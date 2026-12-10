@@ -4,11 +4,11 @@
 [![rank](https://make.fun/badge/u-jackxyz72-your-mom-s-most-repeated-line-a870f5c7/bjc2006429-oss/your-mom-line/rank.svg)](https://make.fun/bounty/u-jackxyz72-your-mom-s-most-repeated-line-a870f5c7/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-your-mom-s-most-repeated-line-a870f5c7)
 [![reward](https://make.fun/badge/u-jackxyz72-your-mom-s-most-repeated-line-a870f5c7/bjc2006429-oss/your-mom-line/reward.svg)](https://make.fun/bounty/u-jackxyz72-your-mom-s-most-repeated-line-a870f5c7?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-your-mom-s-most-repeated-line-a870f5c7)
 
-Every household has one sentence that plays on repeat, and this is ours: the answer to "can we eat out?" that never changes, only the leftovers do.
+Ask any kid what their mom says most and you will get the same answer, word for word, in every house on the street. This entry just lets her finish the sentence — and the finish is where the laugh lives, because the food she means has dates on it.
 
 > We have food at home, and by food I mean the rice from Tuesday, the soup from Thursday, and the oranges I saved for guests since March.
 
-At 135 characters it sits comfortably inside the 200-character gate. The first half is the universal mom line; the second half is what makes it this mom's line — the rice is dated, the soup is dated, and the good oranges have been waiting for visitors since March. Fridge history as a meal plan, and the guests' fruit kept under guard.
+The line runs 135 characters, well inside the 200-character gate. The first clause is the classic; the rest is the evidence. Tuesday's rice, Thursday's soup, and oranges that have been reserved for visitors since March — three leftovers, three timestamps, one very patient fridge.
 
 ## Run it
 
