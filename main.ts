@@ -1,7 +1,8 @@
-// your-mom-line: the sentence mom repeats most, made concrete.
+// your-mom-line: mom's most repeated sentence, pinned down with dates.
 //
-// One line, three leftovers with dates on them. That is the whole joke:
-// the universal answer, plus the fridge's memory doing the arguing.
+// The entry is one line, and its whole joke is three dated leftovers:
+// the answer every kid knows, backed up by the fridge remembering
+// exactly when each thing was saved.
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
@@ -18,7 +19,7 @@ function measure(s: string): number {
 function guard(s: string): number {
   const size = measure(s);
   if (size < LOW || size > HIGH) {
-    throw new Error(`entry is ${size} chars; must be ${LOW}-${HIGH}`);
+    throw new Error(`entry is ${size} chars, outside the ${LOW}-${HIGH} char gate`);
   }
   if (s.includes("\n")) {
     throw new Error("entry must be one line");
